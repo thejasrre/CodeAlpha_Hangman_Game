@@ -28,11 +28,9 @@ This is a simple word guessing game. The player needs to guess the secret word b
 
 ```bash
 python hangamn.py
-## Author
-Sunkara Thejasree
+
 ```
 ## Author
 Sunkara Thejasree
 
-## Author
-Thejasrre
+
