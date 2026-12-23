@@ -180,3 +180,10 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 portfolio.csv
+# Email Extractor generated files
+extracted_emails.txt
+email_report.txt
+
+# Input files containing email data
+emails.txt
+emails2.txt
