@@ -187,3 +187,4 @@ email_report.txt
 # Input files containing email data
 emails.txt
 emails2.txt
+chat_history.txt

@@ -130,6 +130,72 @@ These files are generated automatically by the program and are excluded from Git
 - Data Processing
 - Report Generation
 - Menu-Driven Programming
+---
+
+## Task 4: Python Chatbot
+
+### Project Description
+
+A Python-based rule-driven chatbot that interacts with users through predefined responses and useful features such as calculations, date and time display, personalized greetings, and conversation history management.
+
+### Features
+
+- Greeting responses
+- Personalized user greetings
+- How are you responses
+- Chatbot name identification
+- Help command
+- Current date and time display
+- Basic calculator
+- Random motivational responses
+- Conversation history saving
+- View previous chat history
+- Clear chat history with confirmation
+- Exit option
+
+### Technologies Used
+
+- Python
+- Random Module
+- Regular Expressions (re)
+- Datetime Module
+- OS Module
+- File Handling
+
+### How to Run
+
+1. Install Python.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Run the following command:
+
+```bash
+python basic_chatbot.py
+```
+
+### Generated Files
+
+- `chat_history.txt`
+
+The conversation history file is generated automatically and excluded from GitHub to protect personal conversations.
+
+### Learning Outcomes
+
+- Python functions
+- Conditional statements
+- While loops
+- User input handling
+- String manipulation
+- Regular expressions
+- Random response generation
+- Basic calculations
+- Date and time operations
+- File handling
+- Exception handling
+
+### Project Type
+
+Rule-Based Chatbot (Predefined Responses)
 
 ## Author
 
